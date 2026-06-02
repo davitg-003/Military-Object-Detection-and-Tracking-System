@@ -1,0 +1,62 @@
+VIDEOS_DIR = "videos"
+
+YOLO_MODEL = "models/best.pt"
+
+OUTPUT_DIR = "outputs"
+
+BACKBONE = "models/nanotrack_backbone_sim.onnx"
+
+HEAD = "models/nanotrack_head_sim.onnx"
+
+
+TARGET_CLASSES = [0, 1]
+
+DETECT_EVERY = 10
+
+CONF = 0.7
+RECHECK_CONF = 0.35
+
+TRACK_SCORE_THRESH = 0.45
+
+MAX_MISSED_FRAMES = 30
+MAX_YOLO_MISSED = 4
+
+LOST_TTL = 60
+
+MIN_BOX_AREA = 8 * 8
+
+MATCH_IOU_THRESH = 0.25
+CENTER_DIST_THRESH = 120
+
+REID_IOU_THRESH = 0.15
+REID_CENTER_DIST_THRESH = 150
+
+RECHECK_FRAMES = 5
+RECHECK_MARGIN = 20
+
+HIGHLIGHT_FRAMES = 20
+
+SIFT_REID_ENABLE = True
+
+MAX_CROP_HISTORY = 4
+
+SIFT_MIN_MATCHES = 8
+SIFT_RATIO_TEST = 0.75
+
+VIDEO_EXTS = {
+    ".mp4", ".avi", ".mov", ".mkv",
+    ".webm", ".MP4", ".AVI", ".MOV",
+    ".MKV", ".WEBM"
+}
+
+TRACK_BOX_COLOR = (255, 0, 0)
+
+YOLO_BOX_COLOR = (0, 0, 255)
+
+KALMAN_ARROW_COLOR = (0, 255, 0)
+
+INFO_COLOR = (0, 255, 255)
+
+NEW_TRACK_COLOR = (0, 255, 255)
+
+RESTORED_TRACK_COLOR = (255, 0, 255)

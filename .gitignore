@@ -1,0 +1,17 @@
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+.idea/
+.vscode/
+
+outputs/
+image_results/
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+.DS_Store
